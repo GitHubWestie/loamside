@@ -28,4 +28,5 @@ body {
     font-size: var(--text-body);
     line-height: var(--leading-body);
     color: var(--color-text);
+    background-color: var(--color-bg);
 }

@@ -1,5 +1,6 @@
 @import "./base.css";
 @import "./tokens.css";
+@import "./components.css";
 
 .container {
     max-width: var(--container-max-width);

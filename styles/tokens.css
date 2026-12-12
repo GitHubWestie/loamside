@@ -1,0 +1,88 @@
+:root {
+    /* Colours */
+    --color-bg: #FBF7F0;
+    --color-bg-alt: #F3EDE2;
+    --color-surfac: #FFFFFF;
+    --color-primar: #1F4D3A;
+    --color-primary-hover: #173B2C;
+    --color-primary-soft: #E3EDE6;
+    --color-accent: #B4532F;
+    --color-accent-hover: #9A4426;
+    --color-accent-soft: #F6E3D9;
+    --color-text: #1C1C1A;
+    --color-text-muted: #5E5B55;
+    --color-on-primary: #FFFFFF;
+    --color-on-primary-muted: #CFE0D5;
+    --color-border: #E6DFD3;
+    --color-error: #B3261E;
+    --color-error-on-dark: #FFB4AB;
+    --color-footer-bg: #1C1C1A;
+    --color-footer-text: #E6DFD3;
+    --color-footer-muted: #A8A39A;
+
+    /* Typography */
+    --font-family-heading: 'Fraunces', Georgia, serif;
+    --font-family-body: 'Inter', system-ui, sans-serif;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --text-h1: clamp(2.5rem, -0.5118rem + 6.2745vw, 3.5rem);
+    --leading-h1: clamp(3rem, -0.0118rem + 6.2745vw, 4rem);
+    --tracking-h1: -0.01em;
+    --text-h2: clamp(2rem, 0.4941rem + 3.1373vw, 2.5rem);
+    --leading-h2: clamp(2.5rem, 0.9941rem + 3.1373vw, 3rem);
+    --text-h3: clamp(1.25rem, 0.4971rem + 1.5686vw, 1.5rem);
+    --leading-h3: clamp(1.75rem, 0.9971rem + 1.5686vw, 2rem);
+    --text-figure: clamp(2rem, 0.4941rem + 3.1373vw, 2.5rem);
+    --leading-figure: clamp(2.5rem, 0.9941rem + 3.1373vw, 3rem);
+    --text-price: clamp(2.5rem, 0.9941rem + 3.1373vw, 3rem);
+    --leading-price: clamp(3rem, 1.4941rem + 3.1373vw, 3.5rem);
+    --text-body-large: clamp(1.125rem, 0.7485rem + 0.7843vw, 1.25rem);
+    --leading-body-large: clamp(1.75rem, 1.3735rem + 0.7843vw, 1.875rem);
+    --text-body: clamp(1rem, 1rem + 0vw, 1rem);
+    --leading-body: clamp(1.625rem, 1.625rem + 0vw, 1.625rem);
+    --text-small: clamp(0.875rem, 0.875rem + 0vw, 0.875rem);
+    --leading-small: clamp(1.25rem, 1.25rem + 0vw, 1.25rem);
+    --text-eyebrow: clamp(0.8125rem, 0.6243rem + 0.3922vw, 0.875rem);
+    --leading-eyebrow: clamp(1.25rem, 1.25rem + 0vw, 1.25rem);
+    --text-nav-link: clamp(1rem, 0.6235rem + 0.7843vw, 1.125rem);
+    --leading-nav-link: clamp(1.5rem, 0.7471rem + 1.5686vw, 1.75rem);
+    --text-button: clamp(1rem, 1rem + 0vw, 1rem);
+    --leading-button: clamp(1.5rem, 1.5rem + 0vw, 1.5rem);
+
+    /* Layout */
+    --container-max-width: 75rem;
+
+    /* Spacing */
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-12: 3rem;
+    --space-16: 4rem;
+    --space-24: 6rem;
+    --space-32: 8rem;
+
+    /* Section spacing */
+    --space-section-inset: clamp(4rem, -2.0235rem + 12.549vw, 6rem);
+    --space-section-stack: clamp(2rem, -1.0118rem + 6.2745vw, 3rem);
+    --space-container: 1.25rem;
+
+    /* Radius */
+    --radius-sm: 0.5rem;
+    --radius-md: 1rem;
+    --radius-lg: 1.5rem;
+    --radius-pill: 999px;
+
+    /* Elevation */
+    --shadow-card: 0 1px 2px rgb(28 28 26 / 0.06), 0 8px 24px rgb(28 28 26 / 0.06);
+    --shadow-header: 0 4px 16px rgb(28 28 26 / 0.06);
+
+    @media (min-width: 768px) {
+        :root {
+            --space-container: 1.5rem;
+        }
+    }
+}

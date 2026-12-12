@@ -1,0 +1,43 @@
+@import "./base.css";
+@import "./tokens.css";
+
+.container {
+    max-width: var(--container-max-width);
+    margin-inline: auto;
+    padding: var(--space-container);
+}
+
+.skip-link {
+    position: absolute;
+    top: -100%;
+    left: 0;
+    padding: var(--space-2) var(--space-4);
+    background: var(--color-accent);
+    color: #fff;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 2px;
+}
+
+.panel-green:focus-visible,
+footer:focus-visible {
+    outline-color: var(--color-accent-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

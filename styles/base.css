@@ -21,12 +21,36 @@ button,
 textarea,
 select {
     font: inherit;
+    border: none;
+    background-color: transparent;
 }
 
 body {
+    color: var(--color-text);
+    background-color: var(--color-bg);
     font-family: var(--font-family-body);
     font-size: var(--text-body);
     line-height: var(--leading-body);
-    color: var(--color-text);
+}
+
+header {
     background-color: var(--color-bg);
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 4rem;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-text);
+    font-weight: var(--font-weight-medium);
+}
+
+@media (min-width: 768px) {
+    header {
+        height: 4.5rem;
+    }
 }

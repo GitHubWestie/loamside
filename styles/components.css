@@ -46,3 +46,34 @@
     transform: translateY(1px);
     transition: background-color 150ms ease-out, color 150ms ease-out;
 }
+
+.logo {
+    font-family: var(--font-family-heading);
+    font-size: var(--text-h3);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--leading-h3);
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+}
+
+.mob-nav-btn {
+    height: 2.75rem;
+    width: auto;
+}
+
+.nav-large {
+    display: none;
+    align-items: center;
+    gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+    .mob-nav-btn {
+        display: none;
+    }
+
+    .nav-large {
+        display: flex;
+    }
+}

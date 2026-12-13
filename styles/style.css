@@ -1,12 +1,7 @@
 @import "./base.css";
 @import "./tokens.css";
+@import "./layout.css";
 @import "./components.css";
-
-.container {
-    max-width: var(--container-max-width);
-    margin-inline: auto;
-    padding: var(--space-container);
-}
 
 .skip-link {
     position: absolute;
